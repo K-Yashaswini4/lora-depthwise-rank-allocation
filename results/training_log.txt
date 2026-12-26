@@ -1,0 +1,186 @@
+[GPU 0] started base_seed42
+[GPU 0] base_seed42: rch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+[GPU 0] base_seed42: step 200/1415 loss 2.473 val_acc 0.6041
+[GPU 0] base_seed42: step 400/1415 loss 1.362 val_acc 0.6974
+[GPU 0] base_seed42: step 800/1415 loss 0.729 val_acc 0.7865
+[GPU 0] base_seed42: step 1000/1415 loss 0.429 val_acc 0.8269
+[GPU 0] base_seed42: step 1200/1415 loss 0.074 val_acc 0.8560
+[GPU 0] finished base_seed42
+[GPU 0] started uniform_seed42
+[GPU 0] uniform_seed42: rch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+[GPU 0] uniform_seed42: rch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+[GPU 0] uniform_seed42: step 200/1415 loss 1.040 val_acc 0.8415
+[GPU 0] uniform_seed42: step 200/1415 loss 1.040 val_acc 0.8415
+[GPU 0] uniform_seed42: step 400/1415 loss 0.314 val_acc 0.9223
+[GPU 0] uniform_seed42: step 400/1415 loss 0.314 val_acc 0.9223
+[GPU 0] uniform_seed42: step 400/1415 loss 0.314 val_acc 0.9223
+[GPU 0] uniform_seed42: step 600/1415 loss 0.053 val_acc 0.9285
+[GPU 0] uniform_seed42: step 600/1415 loss 0.053 val_acc 0.9285
+[GPU 0] uniform_seed42: step 800/1415 loss 0.127 val_acc 0.9285
+[GPU 0] uniform_seed42: step 800/1415 loss 0.127 val_acc 0.9285
+[GPU 0] uniform_seed42: step 1000/1415 loss 0.186 val_acc 0.9389
+[GPU 0] uniform_seed42: step 1000/1415 loss 0.186 val_acc 0.9389
+[GPU 0] uniform_seed42: step 1200/1415 loss 0.000 val_acc 0.9409
+[GPU 0] uniform_seed42: step 1200/1415 loss 0.000 val_acc 0.9409
+[GPU 0] uniform_seed42: step 1400/1415 loss 0.000 val_acc 0.9399
+[GPU 0] finished uniform_seed42
+[GPU 0] started increasing_seed42
+[GPU 0] increasing_seed42: rch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+[GPU 0] increasing_seed42: rch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+[GPU 0] increasing_seed42: step 200/1415 loss 1.072 val_acc 0.8560
+[GPU 0] increasing_seed42: step 200/1415 loss 1.072 val_acc 0.8560
+[GPU 0] increasing_seed42: step 200/1415 loss 1.072 val_acc 0.8560
+[GPU 0] increasing_seed42: step 400/1415 loss 0.275 val_acc 0.9202
+[GPU 0] increasing_seed42: step 400/1415 loss 0.275 val_acc 0.9202
+[GPU 0] increasing_seed42: step 600/1415 loss 0.124 val_acc 0.9306
+[GPU 0] increasing_seed42: step 600/1415 loss 0.124 val_acc 0.9306
+[GPU 0] increasing_seed42: step 800/1415 loss 0.303 val_acc 0.9337
+[GPU 0] increasing_seed42: step 800/1415 loss 0.303 val_acc 0.9337
+[GPU 0] increasing_seed42: step 1000/1415 loss 0.178 val_acc 0.9378
+[GPU 0] increasing_seed42: step 1000/1415 loss 0.178 val_acc 0.9378
+[GPU 0] increasing_seed42: step 1200/1415 loss 0.000 val_acc 0.9368
+[GPU 0] increasing_seed42: step 1200/1415 loss 0.000 val_acc 0.9368
+[GPU 0] increasing_seed42: step 1200/1415 loss 0.000 val_acc 0.9368
+[GPU 0] finished increasing_seed42
+[GPU 0] started decreasing_seed42
+[GPU 0] decreasing_seed42: rch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+[GPU 0] decreasing_seed42: rch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+[GPU 0] decreasing_seed42: step 200/1415 loss 1.140 val_acc 0.8290
+[GPU 0] decreasing_seed42: step 200/1415 loss 1.140 val_acc 0.8290
+[GPU 0] decreasing_seed42: step 200/1415 loss 1.140 val_acc 0.8290
+[GPU 0] decreasing_seed42: step 400/1415 loss 0.275 val_acc 0.9067
+[GPU 0] decreasing_seed42: step 400/1415 loss 0.275 val_acc 0.9067
+[GPU 0] decreasing_seed42: step 600/1415 loss 0.062 val_acc 0.9119
+[GPU 0] decreasing_seed42: step 600/1415 loss 0.062 val_acc 0.9119
+[GPU 0] decreasing_seed42: step 800/1415 loss 0.250 val_acc 0.9181
+[GPU 0] decreasing_seed42: step 800/1415 loss 0.250 val_acc 0.9181
+[GPU 0] decreasing_seed42: step 1000/1415 loss 0.038 val_acc 0.9337
+[GPU 0] decreasing_seed42: step 1000/1415 loss 0.038 val_acc 0.9337
+[GPU 0] decreasing_seed42: step 1200/1415 loss 0.000 val_acc 0.9378
+[GPU 0] decreasing_seed42: step 1200/1415 loss 0.000 val_acc 0.9378
+[GPU 0] decreasing_seed42: step 1200/1415 loss 0.000 val_acc 0.9378
+[GPU 0] finished decreasing_seed42
+[GPU 0] started base_seed13
+[GPU 0] base_seed13: rch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+[GPU 0] base_seed13: step 200/1415 loss 1.432 val_acc 0.5834
+[GPU 0] base_seed13: step 600/1415 loss 0.579 val_acc 0.7544
+[GPU 0] base_seed13: step 800/1415 loss 0.770 val_acc 0.7959
+[GPU 0] base_seed13: step 1200/1415 loss 0.172 val_acc 0.8363
+[GPU 0] base_seed13: step 1415/1415 loss 0.285 val_acc 0.8653
+[GPU 0] finished base_seed13
+[GPU 0] started uniform_seed13
+[GPU 0] uniform_seed13: rch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+[GPU 0] uniform_seed13: rch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+[GPU 0] uniform_seed13: step 200/1415 loss 0.344 val_acc 0.8487
+[GPU 0] uniform_seed13: step 200/1415 loss 0.344 val_acc 0.8487
+[GPU 0] uniform_seed13: step 400/1415 loss 0.303 val_acc 0.9150
+[GPU 0] uniform_seed13: step 400/1415 loss 0.303 val_acc 0.9150
+[GPU 0] uniform_seed13: step 400/1415 loss 0.303 val_acc 0.9150
+[GPU 0] uniform_seed13: step 600/1415 loss 0.015 val_acc 0.9244
+[GPU 0] uniform_seed13: step 600/1415 loss 0.015 val_acc 0.9244
+[GPU 0] uniform_seed13: step 800/1415 loss 0.006 val_acc 0.9192
+[GPU 0] uniform_seed13: step 800/1415 loss 0.006 val_acc 0.9192
+[GPU 0] uniform_seed13: step 1000/1415 loss 0.001 val_acc 0.9316
+[GPU 0] uniform_seed13: step 1000/1415 loss 0.001 val_acc 0.9316
+[GPU 0] uniform_seed13: step 1200/1415 loss 0.000 val_acc 0.9399
+[GPU 0] uniform_seed13: step 1200/1415 loss 0.000 val_acc 0.9399
+[GPU 0] uniform_seed13: step 1415/1415 loss 0.000 val_acc 0.9378
+[GPU 0] finished uniform_seed13
+[GPU 0] started increasing_seed13
+[GPU 0] increasing_seed13: rch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+[GPU 0] increasing_seed13: rch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+[GPU 0] increasing_seed13: step 200/1415 loss 0.313 val_acc 0.8549
+[GPU 0] increasing_seed13: step 200/1415 loss 0.313 val_acc 0.8549
+[GPU 0] increasing_seed13: step 400/1415 loss 0.327 val_acc 0.9109
+[GPU 0] increasing_seed13: step 400/1415 loss 0.327 val_acc 0.9109
+[GPU 0] increasing_seed13: step 400/1415 loss 0.327 val_acc 0.9109
+[GPU 0] increasing_seed13: step 600/1415 loss 0.013 val_acc 0.9161
+[GPU 0] increasing_seed13: step 600/1415 loss 0.013 val_acc 0.9161
+[GPU 0] increasing_seed13: step 800/1415 loss 0.013 val_acc 0.9264
+[GPU 0] increasing_seed13: step 800/1415 loss 0.013 val_acc 0.9264
+[GPU 0] increasing_seed13: step 1000/1415 loss 0.002 val_acc 0.9337
+[GPU 0] increasing_seed13: step 1000/1415 loss 0.002 val_acc 0.9337
+[GPU 0] increasing_seed13: step 1200/1415 loss 0.000 val_acc 0.9316
+[GPU 0] increasing_seed13: step 1200/1415 loss 0.000 val_acc 0.9316
+[GPU 0] increasing_seed13: step 1200/1415 loss 0.000 val_acc 0.9316
+[GPU 0] finished increasing_seed13
+[GPU 0] started decreasing_seed13
+[GPU 0] decreasing_seed13: rch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+[GPU 0] decreasing_seed13: rch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+[GPU 0] decreasing_seed13: step 200/1415 loss 0.294 val_acc 0.8508
+[GPU 0] decreasing_seed13: step 200/1415 loss 0.294 val_acc 0.8508
+[GPU 0] decreasing_seed13: step 200/1415 loss 0.294 val_acc 0.8508
+[GPU 0] decreasing_seed13: step 400/1415 loss 0.399 val_acc 0.9109
+[GPU 0] decreasing_seed13: step 400/1415 loss 0.399 val_acc 0.9109
+[GPU 0] decreasing_seed13: step 600/1415 loss 0.011 val_acc 0.9264
+[GPU 0] decreasing_seed13: step 600/1415 loss 0.011 val_acc 0.9264
+[GPU 0] decreasing_seed13: step 800/1415 loss 0.020 val_acc 0.9202
+[GPU 0] decreasing_seed13: step 800/1415 loss 0.020 val_acc 0.9202
+[GPU 0] decreasing_seed13: step 1000/1415 loss 0.054 val_acc 0.9337
+[GPU 0] decreasing_seed13: step 1000/1415 loss 0.054 val_acc 0.9337
+[GPU 0] decreasing_seed13: step 1200/1415 loss 0.000 val_acc 0.9399
+[GPU 0] decreasing_seed13: step 1200/1415 loss 0.000 val_acc 0.9399
+[GPU 0] decreasing_seed13: step 1200/1415 loss 0.000 val_acc 0.9399
+[GPU 0] finished decreasing_seed13
+[GPU 0] started base_seed77
+[GPU 0] base_seed77: rch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+[GPU 0] base_seed77: step 200/1415 loss 1.369 val_acc 0.6155
+[GPU 0] base_seed77: step 600/1415 loss 0.984 val_acc 0.7244
+[GPU 0] base_seed77: step 800/1415 loss 0.355 val_acc 0.7886
+[GPU 0] base_seed77: step 1200/1415 loss 0.067 val_acc 0.8456
+[GPU 0] base_seed77: step 1415/1415 loss 0.855 val_acc 0.8653
+[GPU 0] finished base_seed77
+[GPU 0] started uniform_seed77
+[GPU 0] uniform_seed77: rch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+[GPU 0] uniform_seed77: rch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+[GPU 0] uniform_seed77: step 200/1415 loss 0.802 val_acc 0.8425
+[GPU 0] uniform_seed77: step 200/1415 loss 0.802 val_acc 0.8425
+[GPU 0] uniform_seed77: step 400/1415 loss 0.379 val_acc 0.8984
+[GPU 0] uniform_seed77: step 400/1415 loss 0.379 val_acc 0.8984
+[GPU 0] uniform_seed77: step 400/1415 loss 0.379 val_acc 0.8984
+[GPU 0] uniform_seed77: step 600/1415 loss 0.199 val_acc 0.9306
+[GPU 0] uniform_seed77: step 600/1415 loss 0.199 val_acc 0.9306
+[GPU 0] uniform_seed77: step 800/1415 loss 0.045 val_acc 0.9389
+[GPU 0] uniform_seed77: step 800/1415 loss 0.045 val_acc 0.9389
+[GPU 0] uniform_seed77: step 1000/1415 loss 0.074 val_acc 0.9430
+[GPU 0] uniform_seed77: step 1000/1415 loss 0.074 val_acc 0.9430
+[GPU 0] uniform_seed77: step 1200/1415 loss 0.000 val_acc 0.9420
+[GPU 0] uniform_seed77: step 1200/1415 loss 0.000 val_acc 0.9420
+[GPU 0] uniform_seed77: step 1415/1415 loss 0.000 val_acc 0.9420
+[GPU 0] finished uniform_seed77
+[GPU 0] started increasing_seed77
+[GPU 0] increasing_seed77: rch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+[GPU 0] increasing_seed77: rch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+[GPU 0] increasing_seed77: step 200/1415 loss 0.803 val_acc 0.8446
+[GPU 0] increasing_seed77: step 200/1415 loss 0.803 val_acc 0.8446
+[GPU 0] increasing_seed77: step 400/1415 loss 0.373 val_acc 0.9078
+[GPU 0] increasing_seed77: step 400/1415 loss 0.373 val_acc 0.9078
+[GPU 0] increasing_seed77: step 400/1415 loss 0.373 val_acc 0.9078
+[GPU 0] increasing_seed77: step 600/1415 loss 0.252 val_acc 0.9275
+[GPU 0] increasing_seed77: step 600/1415 loss 0.252 val_acc 0.9275
+[GPU 0] increasing_seed77: step 800/1415 loss 0.048 val_acc 0.9285
+[GPU 0] increasing_seed77: step 800/1415 loss 0.048 val_acc 0.9285
+[GPU 0] increasing_seed77: step 1000/1415 loss 0.003 val_acc 0.9409
+[GPU 0] increasing_seed77: step 1000/1415 loss 0.003 val_acc 0.9409
+[GPU 0] increasing_seed77: step 1200/1415 loss 0.002 val_acc 0.9389
+[GPU 0] increasing_seed77: step 1200/1415 loss 0.002 val_acc 0.9389
+[GPU 0] increasing_seed77: step 1200/1415 loss 0.002 val_acc 0.9389
+[GPU 0] finished increasing_seed77
+[GPU 0] started decreasing_seed77
+[GPU 0] decreasing_seed77: rch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+[GPU 0] decreasing_seed77: rch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+[GPU 0] decreasing_seed77: step 200/1415 loss 0.938 val_acc 0.8373
+[GPU 0] decreasing_seed77: step 200/1415 loss 0.938 val_acc 0.8373
+[GPU 0] decreasing_seed77: step 200/1415 loss 0.938 val_acc 0.8373
+[GPU 0] decreasing_seed77: step 400/1415 loss 0.373 val_acc 0.8974
+[GPU 0] decreasing_seed77: step 400/1415 loss 0.373 val_acc 0.8974
+[GPU 0] decreasing_seed77: step 600/1415 loss 0.337 val_acc 0.9254
+[GPU 0] decreasing_seed77: step 600/1415 loss 0.337 val_acc 0.9254
+[GPU 0] decreasing_seed77: step 800/1415 loss 0.046 val_acc 0.9306
+[GPU 0] decreasing_seed77: step 800/1415 loss 0.046 val_acc 0.9306
+[GPU 0] decreasing_seed77: step 1000/1415 loss 0.087 val_acc 0.9399
+[GPU 0] decreasing_seed77: step 1000/1415 loss 0.087 val_acc 0.9399
+[GPU 0] decreasing_seed77: step 1200/1415 loss 0.000 val_acc 0.9451
+[GPU 0] decreasing_seed77: step 1200/1415 loss 0.000 val_acc 0.9451
+[GPU 0] decreasing_seed77: step 1200/1415 loss 0.000 val_acc 0.9451
+[GPU 0] finished decreasing_seed77

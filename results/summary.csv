@@ -1,0 +1,5 @@
+method,test_acc,test_macro_f1,trainable_params,train_minutes,acc_std_over_seeds
+base,0.8581,0.8583,68992,2.8084,0.0027
+uniform,0.9273,0.9272,2268544,7.9532,0.0028
+increasing,0.9259,0.9258,2268544,8.133,0.0033
+decreasing,0.9285,0.9285,2268544,8.1397,0.0037

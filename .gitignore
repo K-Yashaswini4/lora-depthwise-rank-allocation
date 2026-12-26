@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Hugging Face / PyTorch caches & training checkpoints
+hf_cache/
+lora_cls_outputs/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.tmp
+*.pkl
+*.log

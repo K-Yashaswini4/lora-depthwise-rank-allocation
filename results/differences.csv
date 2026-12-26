@@ -1,0 +1,7 @@
+comparison,diff_points,ci_low,ci_high,clear_on_this_test_set
+uniform - base,6.91,5.98,7.88,True
+increasing - base,6.77,5.84,7.72,True
+decreasing - base,7.03,6.09,7.99,True
+increasing - uniform,-0.14,-0.5,0.2,False
+decreasing - uniform,0.12,-0.23,0.47,False
+increasing - decreasing,-0.26,-0.67,0.13,False
